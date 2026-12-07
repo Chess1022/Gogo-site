@@ -9,7 +9,6 @@ main{
 }
 .one{
     display: flex;
-    justify-content: center;
     margin-bottom: 20px;
 }
 .one-left{
@@ -23,7 +22,7 @@ main{
     display: flex;
     
     align-items: center;
-    font-size: 12px;
+    font-size: 16px;
 }
 .left{
     margin-top: -5px;
@@ -44,6 +43,7 @@ main{
 }
 .right{
     display: flex;
+    justify-content: right;
     margin-top: 17px;
 }
 .right-left{
@@ -98,7 +98,7 @@ main{
     font-size: 18px;
 }
 .dollar{    
-    color: green;
+    color: #2ADB00;
     display: flex;
     text-align: center;
     font-size: 19px;
@@ -192,6 +192,7 @@ main{
     text-align: center;
     
 }
+
 .three{
     margin-bottom: 26px;
 }
@@ -280,18 +281,152 @@ main{
     z-index: 6;
     color: white;
 }
-
+.four-left{
+    width: 760px;
+    height: 3226.27px;
+}
 .four{
-    height:3246.27px;   
+    width: 760px;
+    height:3246.27px;
+     margin-top: 40px;
+}
+.four-to{
+    display: flex;
+    margin-bottom: 40px;
+    width: 760px;
+}
+.four-top{
+    display: flex;
 }
 .four-top-one{
     display: flex;
     font-size: 16px;
+    width: 697.87px;
 }
-.four-top-one>p{
+.four-top-left{
+    width: 103.81px;
+    height: 60px;
+    margin-right: 15px;
+}
+.four-top-left-top{
+    width: 96.53px;
+    height: 26px;
+    margin-bottom: 5px;
+}
+.four-top-left-top{
+    display: flex;
+}
+.four-top-left-top>p{
     margin-right: 2px;
     color: #407CE8;
 }
-.four-top-one>img{
+.four-top-left-top>img{
     margin-top: -4px;
+}
+.four-top-left-center{
+    background-color: #407CE8;
+    width: 103.81px;
+    height: 7px;
+    border-radius: 20px;
+}
+.four-top-left-bottom{
+    width: 67.12px;
+    height: 22px;
+    color: #407CE8;
+    font-size: 13px;
+    margin-left: 18.35px;
+    margin-top: 5px;
+}
+.four-top-right{
+    display: flex;
+    height: 29px;
+    width: 620.0125px;
+    margin-top: 34px;
+    margin-right: 1px;
+}
+.four-top-right-top{
+    width: 103.81px;
+    height: 7px;
+    border-radius: 20px;
+    margin-left: 10px;
+    background-color: #EFEFEF;
+}
+.four-top-right-bottom{
+    width: 67.12px;
+    height: 22px;
+    font-size: 13px;
+    color: #EFEFEF;
+    margin-left: 31.78px;
+}
+.four-top-right-two{
+    margin-right: 15.12px;
+}
+.four-top-right-right{
+    width: 27px;
+    height: 27px;
+    border-radius: 5px;
+    background-color: #EFEFEF;
+    display: flex;
+    justify-content: center;
+}
+.four-top-right-right-text{
+    color: #6C6C6C;
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 400;
+    padding-right: 20px;
+}
+.four-bottom{
+    width: 690xp;
+    height: 3123.27px;
+}
+.four-bottom-top{
+    display: flex;
+    margin-bottom: 30px;
+}
+.four-bottom-top-right{
+    width: 480px;
+    height: 150px;
+}
+.four-bottom-top-right-top{
+    width: 450px;
+    height: 52px;
+    margin-left: 30px;
+    font-size: 19px;
+    margin-top: 0.5px;
+    margin-bottom: 10px;
+}
+.four-bottom-top-right-center{
+    width: 450px;
+    height: 46px;
+    margin-left: 30px;
+    color: #888888;
+    font-size: 14px;
+}
+.four-bottom-top-right-right{
+    width: 220px;
+    height: 22px;
+    margin-left: 30px;
+}
+.four-bottom-top-right-right{
+    display: flex;
+}
+.four-bottom-top-right-right-one{
+    display: flex;
+}
+.four-bottom-top-right-right-two{
+    display: flex;
+}
+.four-bottom-top-right-right-one>img{
+    margin-right: 5px;
+}
+.four-bottom-top-right-right-one>p{
+    margin-right: 29.62px;
+    color: #888888;
+}
+.four-bottom-top-right-right-two>img{
+    margin-right: 5px;
+}
+.four-bottom-top-right-right-two>p{
+    color: #888888;
 }
