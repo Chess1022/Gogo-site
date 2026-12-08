@@ -104,7 +104,6 @@ main{
     font-size: 19px;
     margin-right: 5px;
 }
-
 .two{
     width: 1920px;
     height: 768px;
@@ -192,7 +191,6 @@ main{
     text-align: center;
     
 }
-
 .three{
     margin-bottom: 26px;
 }
@@ -374,7 +372,8 @@ main{
     font-size: 14px;
     line-height: 18px;
     font-weight: 400;
-    padding-right: 20px;
+    display: flex;
+    justify-content: center;
 }
 .four-bottom{
     width: 690xp;
@@ -387,13 +386,19 @@ main{
 .four-bottom-top-right{
     width: 480px;
     height: 150px;
+    
 }
 .four-bottom-top-right-top{
-    width: 450px;
-    height: 52px;
     margin-left: 30px;
     font-size: 19px;
     margin-top: 0.5px;
+    margin-bottom: 10px;
+}
+.four-bottom-top-right-top-two{
+    width: 450px;
+    height: 58px;
+    margin-left: 30px;
+    font-size: 19px;
     margin-bottom: 10px;
 }
 .four-bottom-top-right-center{
@@ -416,17 +421,89 @@ main{
 }
 .four-bottom-top-right-right-two{
     display: flex;
+
 }
 .four-bottom-top-right-right-one>img{
     margin-right: 5px;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    margin-top: 3px;
 }
 .four-bottom-top-right-right-one>p{
     margin-right: 29.62px;
     color: #888888;
+    
 }
 .four-bottom-top-right-right-two>img{
     margin-right: 5px;
+    width: 15px;
+    height: 22px;
+    margin-top: -2px;
 }
 .four-bottom-top-right-right-two>p{
     color: #888888;
+    width: 150px;
+    height: 22px;
+}
+.four-bottom-top-right-right-two-three{
+    display: flex;  
+}
+.four-bottom-top-right-right-two-three>img{
+    width: 15px;
+    height: 13.73px;
+    display: flex;
+    align-content: center;
+    margin: 3px;
+}
+.four-bottom-top-right-right-two-three>p{
+    width: 15.96px;
+    height: 22px;
+    color: #888888;
+    display: flex;
+    justify-content: right;
+    margin-right: 29.62px;
+}
+.four-bottom-photo{
+    position: relative;
+}
+.four-bottom-photo-dot{
+    position: absolute;
+    width: 22px;
+    height: 18px;
+    margin-top: 227px;
+    margin-left: 668px;
+}
+.four-bottom-photo-dot-one{
+    width: 7px;
+    height: 7px;
+    margin-top: 7px;
+    opacity: 70%;
+    border-radius: 7px;
+    background-color: #00B0F4;
+}
+.four-bottom-photo-dot-two{
+    width: 7px;
+    height: 7px;
+    margin-top: -7px;
+    margin-left: 11px;
+    opacity: 70%;
+    border-radius: 7px;
+    background-color: #0C509E;
+}
+.four-bottom-bottom{
+    width: 690px;
+    height: 64.27px;
+    border-radius: 5px;
+    border-width: 1px;
+    background-color: #F8F8F8;
+}
+.four-bottom-bottom-center{
+    display: flex;
+    justify-content: center;
+    padding-top: 20.5px;
+}
+.four-lef{
+    display: flex;
 }
