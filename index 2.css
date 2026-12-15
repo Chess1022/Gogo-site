@@ -1308,8 +1308,14 @@ main{
     vertical-align: middle;
 }
 .eight-bottom{
+    display: flex;
     width: 1100px;
     height: 330px;
+    margin-bottom: 60px;
+
+}
+.eight-bottom-left{
+    margin-right:15px ;
 }
 .eight-bottom-left-bottom-top{
     width: 520.5px;
@@ -1358,5 +1364,59 @@ main{
     width: 520.5px;
     height: 26px;
     margin-left: 11px;
+}
 
+
+.nine{
+    width: 1100px;
+    height: 767.25px;
+    background-color: #1A1A1A;
+}
+.nine-to{
+    padding-top: 50px;
+    height: 717.25px;
+    width: 1100px;
+}
+.nine-top{
+    display: flex;
+    width: 81.89px;
+    height: 30px;
+}
+.nine-top>img{
+    margin-right: 10.02px;
+}
+.nine-top-text{ 
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    line-height: 30px;
+    vertical-align: middle;
+}
+.nine-center{
+    width: 1115px;
+    height:263px;
+    margin-top: 20px;
+}
+.nine-center-left{
+    height: 263px;
+    width: 263.75px;
+}
+.nine-center-left-top{
+    position: relative;
+    margin-bottom: 7px;
+}
+.nine-center-left-top>img{
+    position: absolute;
+    width: 263.75px;
+    border-radius: 5px;
+
+}
+.nine-center-left-topp>img{
+    position: absolute;
+}
+.nine-center-left-center{
+    color: green;
+    font-size: 13.67px;
+    line-height: 22px;
 }
