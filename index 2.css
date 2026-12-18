@@ -1372,6 +1372,10 @@ main{
     height: 767.25px;
     background-color: #1A1A1A;
 }
+.nine-center{
+    display: flex;
+    margin-bottom: 80px;
+}
 .nine-to{
     padding-top: 50px;
     height: 717.25px;
@@ -1381,6 +1385,7 @@ main{
     display: flex;
     width: 81.89px;
     height: 30px;
+    background-color: red;
 }
 .nine-top>img{
     margin-right: 10.02px;
@@ -1397,10 +1402,12 @@ main{
     width: 1115px;
     height:263px;
     margin-top: 20px;
+
 }
 .nine-center-left{
     height: 263px;
     width: 263.75px;
+    margin-right: 15px;
 }
 .nine-center-left-top{
     position: relative;
@@ -1415,8 +1422,59 @@ main{
 .nine-center-left-topp>img{
     position: absolute;
 }
-.nine-center-left-center{
-    color: green;
+.nine-center-left-center>p{
+    padding-top: 177px;
+    color:white;
     font-size: 13.67px;
+    line-height : 22px;
+}
+.nine-bottom{
+    display: flex;
+    width: 1115px;
+}
+
+
+.ten{
+    width: 1180px;
+    height: 121.06px;
+    margin-top: 50px;
+}
+.ten-top{
+    margin-right: 72.83px;
+}
+.ten-center{
+    height: 22.03px;
+    display: flex;
+}
+.ten-topp{
+    display: flex;
+}
+.ten-center-left{
+    display: flex;
+    margin-right: 40px;
+}
+.ten-center-left>img{
+    margin-right: 5px;
+}
+.ten-center-left>p{
+    font-size: 15px;
     line-height: 22px;
+}
+.ten-bottom{
+    width: 402.59px;
+    height: 20px;
+    margin-top: 100.23px;
+    font-size: 12px;
+    line-height: 20px;
+}
+.credit-left{
+    margin-right: 13.34px ;
+}
+.credit{
+    display: flex;  
+    margin-top:101.06px;
+    margin-left: 577.38px;
+}
+.dood{
+    display: flex;
 }
